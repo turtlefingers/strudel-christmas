@@ -12,7 +12,7 @@ samples('github:turtlefingers/strudel-xmas-samples')
 
 - 이 한 줄은 이 저장소 `main` 브랜치 맨 위의 `strudel.json`을 읽는다.
 - 주소는 작은따옴표로 쓴다.
-- `strudel.json`에는 `_base`가 없다. 그래서 파일 주소는 `strudel.json`이 있는 폴더를 기준으로 정해진다.
+- `strudel.json` 맨 위의 `_base`에 이 저장소의 raw 주소(`https://raw.githubusercontent.com/turtlefingers/strudel-xmas-samples/main/`)를 적었다. `_base`가 없으면 strudel.cc가 `…/main`과 파일 경로 사이에 `/`를 넣지 않아 모든 파일이 404가 된다(2026-12-20 strudel.cc에서 확인). 저장소 이름이나 브랜치를 바꾸면 이 값도 바꾼다.
 
 ```js
 samples('github:turtlefingers/strudel-xmas-samples')
