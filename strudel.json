@@ -1,0 +1,53 @@
+{
+ "xmas_celesta": {
+  "c4": "xmas_celesta/c4.wav",
+  "c5": "xmas_celesta/c5.wav",
+  "c6": "xmas_celesta/c6.wav",
+  "c7": "xmas_celesta/c7.wav",
+  "e4": "xmas_celesta/e4.wav",
+  "e5": "xmas_celesta/e5.wav",
+  "e6": "xmas_celesta/e6.wav",
+  "e7": "xmas_celesta/e7.wav",
+  "gs4": "xmas_celesta/gs4.wav",
+  "gs5": "xmas_celesta/gs5.wav",
+  "gs6": "xmas_celesta/gs6.wav",
+  "gs7": "xmas_celesta/gs7.wav"
+ },
+ "xmas_pizz": {
+  "c2": "xmas_pizz/c2.wav",
+  "e2": "xmas_pizz/e2.wav",
+  "g2": "xmas_pizz/g2.wav",
+  "b2": "xmas_pizz/b2.wav",
+  "d3": "xmas_pizz/d3.wav",
+  "f3": "xmas_pizz/f3.wav",
+  "a3": "xmas_pizz/a3.wav",
+  "d4": "xmas_pizz/d4.wav",
+  "f4": "xmas_pizz/f4.wav",
+  "a4": "xmas_pizz/a4.wav",
+  "c5": "xmas_pizz/c5.wav",
+  "e5": "xmas_pizz/e5.wav",
+  "g5": "xmas_pizz/g5.wav",
+  "b5": "xmas_pizz/b5.wav",
+  "d6": "xmas_pizz/d6.wav"
+ },
+ "xmas_choir_ooh": {
+  "f3": "xmas_choir_ooh/f3.wav"
+ },
+ "xmas_hohoho": [
+  "xmas_hohoho/00.wav",
+  "xmas_hohoho/01.wav"
+ ],
+ "xmas_merryxmas": [
+  "xmas_merryxmas/00.wav"
+ ],
+ "xmas_kids": [
+  "xmas_kids/00.wav",
+  "xmas_kids/01.wav"
+ ],
+ "xmas_horse": [
+  "xmas_horse/00.wav"
+ ],
+ "xmas_glockgliss": [
+  "xmas_glockgliss/00.wav"
+ ]
+}
